@@ -1,0 +1,14 @@
+:root {
+  --ground: #f0f2eb;
+  --paper: #fbfcf7;
+  --forest: #244b43;
+  --on-forest: #f1f5ed;
+  --stage: #29473e;
+  --accent: #ead271;
+  --pale: #e1ebd6;
+  --ink: #243c34;
+  --muted: #607166;
+  --line: #d5ded2;
+  --focus: #aa742b;
+  color-scheme: light;
+}

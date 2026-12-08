@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T21:06:53.403Z",
+  "title": "Design System: Опора",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Sage ground",
+        "tonalRamp": [
+          "oklch(15.00% 0.00950 119.58)",
+          "oklch(26.43% 0.00950 119.58)",
+          "oklch(37.86% 0.00950 119.58)",
+          "oklch(49.29% 0.00950 119.58)",
+          "oklch(60.71% 0.00950 119.58)",
+          "oklch(72.14% 0.00950 119.58)",
+          "oklch(83.57% 0.00950 119.58)",
+          "oklch(95.00% 0.00950 119.58)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Warm paper",
+        "tonalRamp": [
+          "oklch(15.00% 0.00665 115.70)",
+          "oklch(26.43% 0.00665 115.70)",
+          "oklch(37.86% 0.00665 115.70)",
+          "oklch(49.29% 0.00665 115.70)",
+          "oklch(60.71% 0.00665 115.70)",
+          "oklch(72.14% 0.00665 115.70)",
+          "oklch(83.57% 0.00665 115.70)",
+          "oklch(95.00% 0.00665 115.70)"
+        ]
+      },
+      "forest": {
+        "role": "primary",
+        "displayName": "Deep eucalyptus",
+        "tonalRamp": [
+          "oklch(15.00% 0.04677 178.69)",
+          "oklch(26.43% 0.04677 178.69)",
+          "oklch(37.86% 0.04677 178.69)",
+          "oklch(49.29% 0.04677 178.69)",
+          "oklch(60.71% 0.04677 178.69)",
+          "oklch(72.14% 0.04677 178.69)",
+          "oklch(83.57% 0.04677 178.69)",
+          "oklch(95.00% 0.04677 178.69)"
+        ]
+      },
+      "on-forest": {
+        "role": "primary",
+        "displayName": "Light eucalyptus text",
+        "tonalRamp": [
+          "oklch(15.00% 0.01138 128.59)",
+          "oklch(26.43% 0.01138 128.59)",
+          "oklch(37.86% 0.01138 128.59)",
+          "oklch(49.29% 0.01138 128.59)",
+          "oklch(60.71% 0.01138 128.59)",
+          "oklch(72.14% 0.01138 128.59)",
+          "oklch(83.57% 0.01138 128.59)",
+          "oklch(95.00% 0.01138 128.59)"
+        ]
+      },
+      "stage": {
+        "role": "primary",
+        "displayName": "Movement-stage green",
+        "tonalRamp": [
+          "oklch(15.00% 0.03942 173.00)",
+          "oklch(26.43% 0.03942 173.00)",
+          "oklch(37.86% 0.03942 173.00)",
+          "oklch(49.29% 0.03942 173.00)",
+          "oklch(60.71% 0.03942 173.00)",
+          "oklch(72.14% 0.03942 173.00)",
+          "oklch(83.57% 0.03942 173.00)",
+          "oklch(95.00% 0.03942 173.00)"
+        ]
+      },
+      "accent": {
+        "role": "secondary",
+        "displayName": "Warm yellow",
+        "tonalRamp": [
+          "oklch(15.00% 0.12052 95.77)",
+          "oklch(26.43% 0.12052 95.77)",
+          "oklch(37.86% 0.12052 95.77)",
+          "oklch(49.29% 0.12052 95.77)",
+          "oklch(60.71% 0.12052 95.77)",
+          "oklch(72.14% 0.12052 95.77)",
+          "oklch(83.57% 0.12052 95.77)",
+          "oklch(95.00% 0.12052 95.77)"
+        ]
+      },
+      "pale": {
+        "role": "secondary",
+        "displayName": "Pale sage",
+        "tonalRamp": [
+          "oklch(15.00% 0.02990 127.89)",
+          "oklch(26.43% 0.02990 127.89)",
+          "oklch(37.86% 0.02990 127.89)",
+          "oklch(49.29% 0.02990 127.89)",
+          "oklch(60.71% 0.02990 127.89)",
+          "oklch(72.14% 0.02990 127.89)",
+          "oklch(83.57% 0.02990 127.89)",
+          "oklch(95.00% 0.02990 127.89)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Green ink",
+        "tonalRamp": [
+          "oklch(15.00% 0.03333 171.20)",
+          "oklch(26.43% 0.03333 171.20)",
+          "oklch(37.86% 0.03333 171.20)",
+          "oklch(49.29% 0.03333 171.20)",
+          "oklch(60.71% 0.03333 171.20)",
+          "oklch(72.14% 0.03333 171.20)",
+          "oklch(83.57% 0.03333 171.20)",
+          "oklch(95.00% 0.03333 171.20)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted green text",
+        "tonalRamp": [
+          "oklch(15.00% 0.02654 157.01)",
+          "oklch(26.43% 0.02654 157.01)",
+          "oklch(37.86% 0.02654 157.01)",
+          "oklch(49.29% 0.02654 157.01)",
+          "oklch(60.71% 0.02654 157.01)",
+          "oklch(72.14% 0.02654 157.01)",
+          "oklch(83.57% 0.02654 157.01)",
+          "oklch(95.00% 0.02654 157.01)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Sage divider",
+        "tonalRamp": [
+          "oklch(15.00% 0.01885 137.80)",
+          "oklch(26.43% 0.01885 137.80)",
+          "oklch(37.86% 0.01885 137.80)",
+          "oklch(49.29% 0.01885 137.80)",
+          "oklch(60.71% 0.01885 137.80)",
+          "oklch(72.14% 0.01885 137.80)",
+          "oklch(83.57% 0.01885 137.80)",
+          "oklch(95.00% 0.01885 137.80)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Ochre focus",
+        "tonalRamp": [
+          "oklch(15.00% 0.11037 70.58)",
+          "oklch(26.43% 0.11037 70.58)",
+          "oklch(37.86% 0.11037 70.58)",
+          "oklch(49.29% 0.11037 70.58)",
+          "oklch(60.71% 0.11037 70.58)",
+          "oklch(72.14% 0.11037 70.58)",
+          "oklch(83.57% 0.11037 70.58)",
+          "oklch(95.00% 0.11037 70.58)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Main heading",
+        "purpose": "Balanced page headings; phone override is documented in DESIGN.md."
+      },
+      "headline": {
+        "displayName": "Section heading",
+        "purpose": "Exercise and contextual report headings."
+      },
+      "title": {
+        "displayName": "Subheading",
+        "purpose": "Card subsections and observation titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base document text, with smaller component-specific supporting copy."
+      },
+      "label": {
+        "displayName": "Action label",
+        "purpose": "Standard button text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "selected-repetition",
+        "value": "0 0 0 1px var(--forest)",
+        "purpose": "Outline-like emphasis on the selected repetition, not ambient elevation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-fill",
+        "value": "background .18s ease-out",
+        "purpose": "Button hover fill transition."
+      },
+      {
+        "name": "loading-spin",
+        "value": "spin 1.1s linear infinite",
+        "purpose": "Loading icon rotation; disabled under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-min",
+        "value": "1500px"
+      },
+      {
+        "name": "compact-max",
+        "value": "1180px"
+      },
+      {
+        "name": "single-column-max",
+        "value": "900px"
+      },
+      {
+        "name": "phone-max",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Implemented primary action variant; stop has no separate hover fill in the source.",
+      "html": "<button class=\"ds-button-primary\">Загрузить видео</button>",
+      "css": ".ds-button-primary{font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border:0;border-radius:8px;min-height:44px;font-size:12px;font-weight:700;line-height:1.6;cursor:pointer;transition:background .18s ease-out}.ds-button-primary:disabled{opacity:.5;cursor:not-allowed}.ds-button-primary:focus-visible{outline:3px solid var(--focus);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none}}.ds-button-primary{background:var(--accent);color:var(--ink);}.ds-button-primary:hover{background:#e2c54b}"
+    },
+    {
+      "name": "Quiet action",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Implemented quiet action variant; stop has no separate hover fill in the source.",
+      "html": "<button class=\"ds-button-quiet\">Живая камера</button>",
+      "css": ".ds-button-quiet{font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border:0;border-radius:8px;min-height:44px;font-size:12px;font-weight:700;line-height:1.6;cursor:pointer;transition:background .18s ease-out}.ds-button-quiet:disabled{opacity:.5;cursor:not-allowed}.ds-button-quiet:focus-visible{outline:3px solid var(--focus);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-quiet{transition:none}}.ds-button-quiet{background:var(--paper);color:var(--ink);border:1px solid var(--line);}.ds-button-quiet:hover{background:#e4e9e1}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Implemented secondary action variant; stop has no separate hover fill in the source.",
+      "html": "<button class=\"ds-button-secondary\">Сохранить сводку</button>",
+      "css": ".ds-button-secondary{font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border:0;border-radius:8px;min-height:44px;font-size:12px;font-weight:700;line-height:1.6;cursor:pointer;transition:background .18s ease-out}.ds-button-secondary:disabled{opacity:.5;cursor:not-allowed}.ds-button-secondary:focus-visible{outline:3px solid var(--focus);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-secondary{transition:none}}.ds-button-secondary{background:var(--forest);color:white;}.ds-button-secondary:hover{background:#356155}"
+    },
+    {
+      "name": "Stop action",
+      "kind": "button",
+      "refersTo": "button-stop",
+      "description": "Implemented stop action variant; stop has no separate hover fill in the source.",
+      "html": "<button class=\"ds-button-stop\">Завершить подход</button>",
+      "css": ".ds-button-stop{font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border:0;border-radius:8px;min-height:44px;font-size:12px;font-weight:700;line-height:1.6;cursor:pointer;transition:background .18s ease-out}.ds-button-stop:disabled{opacity:.5;cursor:not-allowed}.ds-button-stop:focus-visible{outline:3px solid var(--focus);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-stop{transition:none}}.ds-button-stop{background:#f0deda;color:#783b31;}"
+    },
+    {
+      "name": "Stage upload action",
+      "kind": "button",
+      "refersTo": "button-stage",
+      "description": "Implemented stage upload action variant; stop has no separate hover fill in the source.",
+      "html": "<button class=\"ds-button-stage\">Выбрать видео</button>",
+      "css": ".ds-button-stage{font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border:0;border-radius:8px;min-height:44px;font-size:12px;font-weight:700;line-height:1.6;cursor:pointer;transition:background .18s ease-out}.ds-button-stage:disabled{opacity:.5;cursor:not-allowed}.ds-button-stage:focus-visible{outline:3px solid var(--focus);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-stage{transition:none}}.ds-button-stage{background:var(--pale);color:var(--forest);min-width:159px;}.ds-button-stage:hover{background:white}"
+    },
+    {
+      "name": "Primary navigation",
+      "kind": "nav",
+      "refersTo": "navigation-active",
+      "description": "Desktop rail controls with a pale active state; the app condenses these to icons on phones.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Основная навигация\"><button class=\"ds-nav-item\" aria-current=\"page\">Разбор движения</button><button class=\"ds-nav-item\">Мои подходы</button><button class=\"ds-nav-item\">Как это работает</button></nav>",
+      "css": ".ds-nav{background:var(--forest);padding:22px;display:grid;gap:8px;width:180px}.ds-nav-item{font-family:Manrope,sans-serif;display:flex;align-items:center;gap:11px;width:100%;text-align:left;padding:13px 10px;color:#d9e8df;border:0;background:none;border-radius:8px;font-size:12px;font-weight:600;line-height:1.6;white-space:nowrap;cursor:pointer}.ds-nav-item:hover{background:#356155}.ds-nav-item[aria-current=page]{background:var(--pale);color:var(--forest)}.ds-nav-item:focus-visible{outline:3px solid var(--focus);outline-offset:4px}"
+    },
+    {
+      "name": "Data status",
+      "kind": "chip",
+      "refersTo": "status-ready",
+      "description": "Available data and partial-analysis labels; these do not grade movement safety.",
+      "html": "<div class=\"ds-status-row\"><span class=\"ds-status\">Есть данные</span><span class=\"ds-status ds-status-limited\">Частичный разбор</span></div>",
+      "css": ".ds-status-row{display:flex;gap:9px;flex-wrap:wrap}.ds-status{font-family:Manrope,sans-serif;border-radius:4px;padding:3px 7px;font-size:10px;font-weight:600;line-height:1.6;background:#e4eddc;color:#3b5f38}.ds-status-limited{background:#f2e7cb;color:#72561c}"
+    },
+    {
+      "name": "Insight card",
+      "kind": "card",
+      "refersTo": "insight-card",
+      "description": "Paper context surface used for setup, live assistance, and the report.",
+      "html": "<aside class=\"ds-insight\"><h2>Разбор подхода</h2><dl><div><dt>Завершённых повторений</dt><dd>5</dd></div><div><dt>Среднее время повтора</dt><dd>3,2 <span>с</span></dd></div></dl><p>Это измерения движения, а не оценка безопасности.</p></aside>",
+      "css": ".ds-insight{font-family:Manrope,sans-serif;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:21px 22px 23px;width:248px;line-height:1.6}.ds-insight h2{margin:0;font-size:17px;font-weight:700;letter-spacing:-.02em}.ds-insight dl{margin:21px 0}.ds-insight dl>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.ds-insight dt{font-size:11px;color:var(--muted);max-width:130px}.ds-insight dd{margin:0;font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}.ds-insight dd span{font-size:12px;color:var(--muted)}.ds-insight p{font-size:10px;color:var(--muted);line-height:1.8;margin:0;padding:15px 0;border-top:1px solid var(--line)}"
+    },
+    {
+      "name": "Playback range",
+      "kind": "input",
+      "refersTo": "playback-range",
+      "description": "Native playback scrubber; the app binds it to playback time.",
+      "html": "<input class=\"ds-range\" type=\"range\" min=\"0\" max=\"60\" step=\"0.1\" value=\"18\" aria-label=\"Позиция в видео\">",
+      "css": ".ds-range{font-family:Manrope,sans-serif;accent-color:var(--forest);min-width:40px;max-width:210px;width:100%;cursor:pointer}.ds-range:focus-visible{outline:3px solid var(--focus);outline-offset:4px}"
+    },
+    {
+      "name": "Selected repetition",
+      "kind": "button",
+      "refersTo": "repetition",
+      "description": "Duration tile with persistent pressed state. Source has no separate hover or active fill; selection is the meaningful state.",
+      "html": "<button class=\"ds-rep\" aria-pressed=\"true\"><span>Повтор 2</span><div class=\"ds-rep-meter\"><i></i></div><strong>3,2 <small>с</small></strong></button>",
+      "css": ".ds-rep{font-family:Manrope,sans-serif;min-width:72px;max-width:125px;padding:10px 10px 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);text-align:left;line-height:1.6;cursor:pointer}.ds-rep>span{font-size:10px;color:var(--muted)}.ds-rep strong{font-size:15px;font-weight:600}.ds-rep strong small{font-size:10px;color:var(--muted);font-weight:400}.ds-rep[aria-pressed=true]{border-color:var(--forest);background:#e5eeda;box-shadow:0 0 0 1px var(--forest)}.ds-rep-meter{height:32px;display:flex;align-items:flex-end;padding:6px 0}.ds-rep-meter i{width:100%;height:20px;min-height:5px;background:#c9d6bd;border-radius:2px}.ds-rep[aria-pressed=true] .ds-rep-meter i{background:#547b59}.ds-rep:focus-visible{outline:3px solid var(--focus);outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Movement-study workspace",
+    "overview": "This document records the implemented prototype, extracted from `src/tokens.css`, `src/styles.css`, `src/App.tsx`, and `src/Stage.tsx`. The working metaphor describes the current implementation; it is not a claim that the user approved a named aesthetic or a standing design workflow.\n\nDeep eucalyptus navigation anchors a pale sage workspace. A dark movement stage holds the video or a clearly labelled synthetic diagram, with compact evidence and instructions beside it. Warm yellow marks the upload action; typography and selection carry the hierarchy with little decorative depth.",
+    "keyCharacteristics": [
+      "Eucalyptus navigation, sage ground, and a warm yellow action.",
+      "Manrope throughout, with compact labels and prominent measured values.",
+      "Video, repetitions, and observations form one reading sequence.",
+      "Fine dividers and tonal surfaces provide structure.",
+      "Synthetic examples and incomplete observations remain visibly labelled.",
+      "Camera setup has a compact header, status above the image, named visibility checks and a timed readiness gate. Comparison combines group medians with selectable synchronized fragments; audio is optional and local."
+    ],
+    "rules": [],
+    "dos": [
+      "Do keep the video, selected repetition, and corresponding measurements synchronized.",
+      "Do keep synthetic examples explicitly labelled in both the stage and the report.",
+      "Do preserve keyboard focus and accessible names on compact mobile controls.",
+      "Do use measured values and text labels together with status color."
+    ],
+    "donts": [
+      "Don't imply that green status means safe or correct technique.",
+      "Don't add ambient card shadows to the current flat surface hierarchy.",
+      "Don't substitute decorative imagery for the user's video or the labelled diagram.",
+      "Don't turn the prototype's limitations into fine print disconnected from the report."
+    ]
+  }
+}
